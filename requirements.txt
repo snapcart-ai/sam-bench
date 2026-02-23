@@ -1,0 +1,14 @@
+# Core
+numpy>=1.24.0
+scipy>=1.10.0
+
+# ML (needed for HuggingFace adapter)
+torch>=2.0.0
+transformers>=4.35.0
+
+# Utilities
+tqdm>=4.65.0
+requests>=2.31.0
+
+# Development
+pytest>=7.4.0

@@ -1,0 +1,72 @@
+[
+  {
+    "model_name": "baseline/heuristic",
+    "overall_score": 84.27,
+    "category_scores": {
+      "price_analysis": 67.96,
+      "purchase_decision": 100.0,
+      "review_synthesis": 100.0
+    },
+    "difficulty_scores": {
+      "easy": 75.0,
+      "medium": 91.67,
+      "hard": 80.0
+    },
+    "num_tasks": 200,
+    "metadata": {
+      "backend": "baseline",
+      "model": "heuristic",
+      "split": "test",
+      "num_tasks": 200,
+      "temperature": 0.0,
+      "seed": 42
+    },
+    "submitted_at": "2026-02-22T13:29:41.397207"
+  },
+  {
+    "model_name": "baseline/random",
+    "overall_score": 29.82,
+    "category_scores": {
+      "price_analysis": 31.3,
+      "purchase_decision": 38.08,
+      "review_synthesis": 20.0
+    },
+    "difficulty_scores": {
+      "easy": 32.5,
+      "medium": 28.89,
+      "hard": 28.33
+    },
+    "num_tasks": 200,
+    "metadata": {
+      "backend": "baseline",
+      "model": "random",
+      "split": "test",
+      "num_tasks": 200,
+      "temperature": 0.0,
+      "seed": 42
+    },
+    "submitted_at": "2026-02-22T13:29:51.998868"
+  },
+  {
+    "model_name": "sam-1-base-mlx",
+    "overall_score": 90.55,
+    "category_scores": {
+      "attribute_extraction": 97.57,
+      "price_analysis": 89.39,
+      "purchase_decision": 94.11,
+      "product_recommendation": 77.76,
+      "query_understanding": 98.37,
+      "product_comparison": 94.88,
+      "personalization": 77.59,
+      "review_synthesis": 92.45
+    },
+    "difficulty_scores": {
+      "medium": 91.17,
+      "easy": 96.89,
+      "hard": 86.84
+    },
+    "num_tasks": 719,
+    "metadata": {},
+    "submitted_at": "2026-02-22T18:14:41.971193"
+  }
+]

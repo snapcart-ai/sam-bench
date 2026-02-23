@@ -1,0 +1,74 @@
+{
+  "name": "SAM-Bench",
+  "version": "0.1.0",
+  "description": "Shopping Assistant Model Benchmark \u2014 a comprehensive benchmark for evaluating AI shopping assistants across 8 task types.",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/snapcart-ai/sam-bench",
+  "task_types": [
+    "product_recommendation",
+    "product_comparison",
+    "review_synthesis",
+    "price_analysis",
+    "purchase_decision",
+    "attribute_extraction",
+    "query_understanding",
+    "personalization"
+  ],
+  "difficulties": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "total_tasks": 1200,
+  "task_type_counts": {
+    "attribute_extraction": 152,
+    "price_analysis": 136,
+    "purchase_decision": 148,
+    "product_recommendation": 178,
+    "query_understanding": 171,
+    "product_comparison": 142,
+    "personalization": 109,
+    "review_synthesis": 164
+  },
+  "difficulty_counts": {
+    "medium": 399,
+    "easy": 404,
+    "hard": 397
+  },
+  "generation_config": {
+    "seed": 42,
+    "tasks_per_type": 150
+  },
+  "features": {
+    "task_id": {
+      "dtype": "string",
+      "description": "Unique task identifier"
+    },
+    "task_type": {
+      "dtype": "string",
+      "description": "One of 8 task types"
+    },
+    "difficulty": {
+      "dtype": "string",
+      "description": "easy, medium, or hard"
+    },
+    "input_data": {
+      "dtype": "dict",
+      "description": "Task input (varies by type)"
+    },
+    "expected_output": {
+      "dtype": "dict",
+      "description": "Expected output"
+    },
+    "metadata": {
+      "dtype": "dict",
+      "description": "Additional task metadata"
+    }
+  },
+  "splits": {
+    "train": "20% of tasks (stratified by type and difficulty)",
+    "validation": "20% of tasks",
+    "test": "60% of tasks"
+  },
+  "citation": "@misc{sam-bench-2025,\n  title={SAM-Bench: A Comprehensive Benchmark for Shopping Assistant Models},\n  author={Project SAM Team},\n  year={2025},\n  url={https://github.com/snapcart-ai/sam-bench}\n}"
+}
